@@ -50,25 +50,3 @@ Start the Streamlit app by running:
 streamlit run main.py
 ```
 
-## Deployment
-To deploy on **Streamlit Cloud**:
-1. Push your code to GitHub.
-2. Go to [Streamlit Cloud](https://share.streamlit.io/).
-3. Deploy your GitHub repo.
-
-## Troubleshooting
-- If you encounter errors related to `asyncio.run()`, ensure that `translate_text()` is not an async function.
-- Ensure all dependencies are installed (`pip install -r requirements.txt`).
-- If the app crashes on Streamlit Cloud, check the logs in the **Manage App** section.
-
-## Future Enhancements
-- **MongoDB integration** for user data persistence.
-- **Google Fit/Apple Health integration** for tracking nutrition data.
-- **Voice input improvements** for better user experience.
-
-## License
-MIT License
-
-## Contact
-For questions or contributions, reach out to **SAI**.
-
